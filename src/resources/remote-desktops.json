@@ -3823,5 +3823,23 @@
 		"notes": "21+ age check\non first visit",
 		"archive": "",
 		"tags": ["misc"]
+	},
+	{
+		"name": "NAVI OS",
+		"url": "https://naviweb.neocities.org",
+		"icon": "obscure.gif",
+		"source": "",
+		"notes": "",
+		"archive": "",
+		"tags": ["personal"]
+	},
+	{
+		"name": "Phosphor OS",
+		"url": "https://iqbalsurya.com",
+		"icon": "windows_new.png",
+		"source": "",
+		"notes": "",
+		"archive": "",
+		"tags": ["personal"]
 	}
 ]
