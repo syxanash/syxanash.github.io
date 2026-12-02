@@ -2862,8 +2862,8 @@
 		"tags": ["personal"]
 	},
 	{
-		"name": "LisaGUI",
-		"url": "https://alpha.lisagui.com",
+		"name": "LisaUI",
+		"url": "http://alpha.lisagui.com",
 		"icon": "mac.gif",
 		"source": "",
 		"notes": "",
