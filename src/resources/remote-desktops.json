@@ -3803,7 +3803,7 @@
 		"icon": "obscure.gif",
 		"source": "https://github.com/Vampuwu/vampii-os",
 		"notes": "",
-		"archive": "",
+		"archive": "https://github.com/Vampuwu/vampii-os",
 		"tags": ["top"]
 	},
 	{
@@ -3850,5 +3850,14 @@
 		"notes": "",
 		"archive": "",
 		"tags": ["tool"]
+	},
+	{
+		"name": "André Smit",
+		"url": "https://andresmit.co.za",
+		"icon": "windows.gif",
+		"source": "https://github.com/iiSmitty/my-website",
+		"notes": "",
+		"archive": "",
+		"tags": ["personal"]
 	}
 ]
