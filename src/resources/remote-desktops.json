@@ -2891,7 +2891,7 @@
 	{
 		"name": "Open Web Desktop",
 		"url": "https://atproto-os.pages.dev",
-		"icon": "windows.gif",
+		"icon": "linux.gif",
 		"source": "https://github.com/owdproject/client",
 		"notes": "",
 		"archive": "",
@@ -3064,7 +3064,7 @@
 		"url": "https://www.patcanella.com/classic/",
 		"icon": "mac.gif",
 		"source": "",
-		"notes": "Works best in\nChromium based browsers",
+		"notes": "Works best with\nChromium based browsers",
 		"archive": "",
 		"tags": ["personal"]
 	},
@@ -3859,5 +3859,14 @@
 		"notes": "",
 		"archive": "",
 		"tags": ["personal"]
+	},
+	{
+		"name": "Windows 3.1",
+		"url": "https://cyberkateto.ink",
+		"icon": "windows.gif",
+		"source": "",
+		"notes": "Works best with\nChromium based browsers",
+		"archive": "",
+		"tags": ["uncanny", "misc"]
 	}
 ]
