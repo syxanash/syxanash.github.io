@@ -407,7 +407,7 @@
 	{
 		"name": "vue win3.1",
 		"url": "https://disjfa.github.io/vue-win-3.1",
-		"icon": "windows.gif",
+		"icon": "win3.gif",
 		"source": "https://github.com/disjfa/vue-win-3.1",
 		"notes": "",
 		"archive": "",
@@ -560,7 +560,7 @@
 	{
 		"name": "Windows 1.0",
 		"url": "https://win1.krnl386.com",
-		"icon": "windows.gif",
+		"icon": "win3.gif",
 		"source": "",
 		"notes": "",
 		"archive": "",
@@ -3746,7 +3746,7 @@
 	{
 		"name": "Wiesław's Windows 3.1",
 		"url": "https://wieslawsoltes.github.io/Win31/",
-		"icon": "windows.gif",
+		"icon": "win3.gif",
 		"source": "https://github.com/wieslawsoltes/Win31",
 		"notes": "",
 		"archive": "",
@@ -3863,7 +3863,7 @@
 	{
 		"name": "Windows 3.1",
 		"url": "https://cyberkateto.ink",
-		"icon": "windows.gif",
+		"icon": "win3.gif",
 		"source": "",
 		"notes": "Works best with\nChromium based browsers",
 		"archive": "",

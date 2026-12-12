@@ -65,6 +65,11 @@ class WebDesktopsBody extends Component {
       buttonSearchIcon: searchIcon,
       filterMap: [
         {
+          filename: 'win3.gif',
+          selected: true,
+          description: 'Windows 3.x',
+        },
+        {
           filename: 'windows.gif',
           selected: true,
           description: 'Windows 9x',
