@@ -2790,15 +2790,6 @@
 		"tags": ["personal"]
 	},
 	{
-		"name": "Mac Themes Garden",
-		"url": "https://macthemes.garden",
-		"icon": "mac.gif",
-		"source": "",
-		"notes": "",
-		"archive": "",
-		"tags": ["poc"]
-	},
-	{
 		"name": "4ndyOS",
 		"url": "https://andy64lol.github.io/4ndyOS/",
 		"icon": "linux.gif",
@@ -3868,5 +3859,23 @@
 		"notes": "Works best with\nChromium based browsers",
 		"archive": "",
 		"tags": ["uncanny", "misc"]
+	},
+	{
+		"name": "Warnet Nusantara.Net",
+		"url": "https://warnet-nusantara.pages.dev",
+		"icon": "windows_new.png",
+		"source": "https://github.com/kelvindesman/warnet-nusantara",
+		"notes": "Credetianls are on\na post-it on the desktop",
+		"archive": "",
+		"tags": ["misc", "game"]
+	},
+	{
+		"name": "RatbagTrashOS",
+		"url": "https://ratbagtrash.com",
+		"icon": "windows.gif",
+		"source": "",
+		"notes": "",
+		"archive": "",
+		"tags": ["personal"]
 	}
 ]
