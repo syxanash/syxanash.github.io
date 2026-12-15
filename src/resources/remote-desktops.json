@@ -3886,5 +3886,14 @@
 		"notes": "",
 		"archive": "",
 		"tags": ["game", "personal"]
+	},
+	{
+		"name": "RetroHexChat",
+		"url": "https://retrohexchat.app",
+		"icon": "windows.gif",
+		"source": "https://github.com/rodrigomarchi/retrohexchat",
+		"notes": "",
+		"archive": "",
+		"tags": ["game", "misc"]
 	}
 ]
