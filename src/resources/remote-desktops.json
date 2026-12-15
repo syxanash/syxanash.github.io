@@ -3877,5 +3877,14 @@
 		"notes": "",
 		"archive": "",
 		"tags": ["personal"]
+	},
+	{
+		"name": "ChannelHell",
+		"url": "https://channelhell.net",
+		"icon": "windows.gif",
+		"source": "",
+		"notes": "",
+		"archive": "",
+		"tags": ["game", "personal"]
 	}
 ]
