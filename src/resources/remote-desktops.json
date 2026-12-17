@@ -3895,5 +3895,14 @@
 		"notes": "",
 		"archive": "",
 		"tags": ["game", "misc"]
+	},
+	{
+		"name": "Berrry Wine",
+		"url": "https://berrry.wine",
+		"icon": "windows.gif",
+		"source": "https://github.com/vgrichina/berrry-wine",
+		"notes": "",
+		"archive": "",
+		"tags": ["game"]
 	}
 ]
