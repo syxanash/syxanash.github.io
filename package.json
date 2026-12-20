@@ -37,7 +37,8 @@
     "start": "NODE_OPTIONS=--openssl-legacy-provider react-scripts start",
     "build": "NODE_OPTIONS=--openssl-legacy-provider react-scripts build",
     "test": "NODE_OPTIONS=--openssl-legacy-provider react-scripts test",
-    "predeploy": "yarn run build",
+    "check-favicons": "node deployment/check_favicons.mjs",
+    "predeploy": "yarn run check-favicons && yarn run build",
     "deploy": "gh-pages -d build -b master"
   },
   "husky": {
