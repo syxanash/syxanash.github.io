@@ -3886,5 +3886,23 @@
 		"notes": "",
 		"archive": "",
 		"tags": ["game"]
+	},
+	{
+		"name": "NeXTstep",
+		"url": "https://nextstep.krumpy.xyz",
+		"icon": "next.gif",
+		"source": "https://github.com/Krumpy1337/NextStepEmu",
+		"notes": "",
+		"archive": "",
+		"tags": ["misc"]
+	},
+	{
+		"name": "KrumpyOS",
+		"url": "https://krumpy.xyz",
+		"icon": "mac_new.gif",
+		"source": "https://github.com/Krumpy1337/KrumpyOS",
+		"notes": "",
+		"archive": "",
+		"tags": ["personal"]
 	}
 ]
