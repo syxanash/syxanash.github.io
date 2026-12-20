@@ -504,7 +504,11 @@ class WebDesktopsBody extends Component {
       .filter(os => os.selected)
       .map(os => os.filename.split('.')[0]);
 
-    Util.setURLHistory('os', selectedOS.join(','), this.props.windowName);
+    if (selectedOS.length === filterMap.length) {
+      Util.removeURLParam('os', this.props.windowName);
+    } else {
+      Util.setURLHistory('os', selectedOS.join(','), this.props.windowName);
+    }
 
     this.setState({
       filterMap: newFilterMap,

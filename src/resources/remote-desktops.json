@@ -585,15 +585,6 @@
 		"tags": ["personal"]
 	},
 	{
-		"name": "VirusvAV",
-		"url": "https://os.virusav.com",
-		"icon": "obscure.gif",
-		"source": "",
-		"notes": "",
-		"archive": "",
-		"tags": ["poc"]
-	},
-	{
 		"name": "some kind of blog",
 		"url": "https://blog.aimen.me",
 		"icon": "mac_new.gif",
@@ -1993,15 +1984,6 @@
 		"url": "https://portfolio.louisthings.com",
 		"icon": "IBM.gif",
 		"source": "",
-		"notes": "",
-		"archive": "",
-		"tags": ["poc"]
-	},
-	{
-		"name": "Windo 8_1",
-		"url": "https://cseriestechhero.github.io/kiosk-setup/services/redir/basepage8_1/session",
-		"icon": "windows_new.png",
-		"source": "https://github.com/CSeriestechhero/kiosk-setup/tree/main/services/redir/",
 		"notes": "",
 		"archive": "",
 		"tags": ["poc"]
