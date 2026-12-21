@@ -38,8 +38,8 @@
     "build": "NODE_OPTIONS=--openssl-legacy-provider react-scripts build",
     "test": "NODE_OPTIONS=--openssl-legacy-provider react-scripts test",
     "check-favicons": "node deployment/check_favicons.mjs",
-    "predeploy": "yarn run check-favicons && yarn run build",
-    "deploy": "gh-pages -d build -b master"
+    "predeploy": "yarn run check-favicons && (git diff --quiet src/resources/remote-desktops.json || git commit -m 'update favicon flags' src/resources/remote-desktops.json) && yarn run build",
+    "deploy": "gh-pages -d build -b master && git push"
   },
   "husky": {
     "hooks": {
