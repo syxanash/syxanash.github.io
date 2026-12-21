@@ -33,7 +33,7 @@ const FALLBACK_ICONS = {
   'windows.gif': 'windows-9x.png',
   'windows_new.png': 'windows-xp.png',
   'windows11.gif': 'win11.png',
-  'mac.gif': 'apple-rainbow.png',
+  'mac.gif': 'finder.png',
   'mac_new.gif': 'apple.png',
   'linux.gif': 'linux.png',
   'unix.gif': 'unix1.png',
