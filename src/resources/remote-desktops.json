@@ -492,7 +492,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Bill's World Wide Boutique",
@@ -510,7 +511,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "Windows 95 Replica",
@@ -672,7 +674,8 @@
 		"source": "https://github.com/marcmascarell/Vuindows",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Gustavo Chico",
@@ -690,7 +693,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "KryptOS",
@@ -744,7 +748,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "HyNET Geocity",
@@ -789,7 +794,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "RaccOS 9",
@@ -798,7 +804,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "daedalOS",
@@ -933,7 +940,8 @@
 		"source": "https://github.com/Yalgie/website",
 		"notes": "",
 		"archive": "",
-		"tags": ["poc", "personal"]
+		"tags": ["poc", "personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Vivek Patel Portfolio",
@@ -951,7 +959,8 @@
 		"source": "https://github.com/remigallego/winampify",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "Try Andy's Desk",
@@ -1140,7 +1149,8 @@
 		"source": "https://github.com/Keeping-History/rt911",
 		"notes": "",
 		"archive": "",
-		"tags": ["top", "uncanny"]
+		"tags": ["top", "uncanny"],
+		"noFavicon": true
 	},
 	{
 		"name": "Core-OS",
@@ -1176,7 +1186,8 @@
 		"source": "https://github.com/InsafKhamzin/portfolio",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Cobra!'s Website",
@@ -1194,7 +1205,8 @@
 		"source": "https://github.com/JonZavialov/portfolio4",
 		"notes": "",
 		"archive": "",
-		"tags": ["poc"]
+		"tags": ["poc"],
+		"noFavicon": true
 	},
 	{
 		"name": "Alina Sava",
@@ -1239,7 +1251,8 @@
 		"source": "https://github.com/TheOldNet/web-windows",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "Puter",
@@ -1284,7 +1297,8 @@
 		"source": "https://github.com/robbiebyrd/classicy",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "HeadOffice",
@@ -1554,7 +1568,8 @@
 		"source": "https://github.com/sosophia10/Time-Capsule",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "SilveOS.com",
@@ -1608,7 +1623,8 @@
 		"source": "https://github.com/maxvp/drops",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "DeskPortal",
@@ -1617,7 +1633,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["poc"]
+		"tags": ["poc"],
+		"noFavicon": true
 	},
 	{
 		"name": "lover.os",
@@ -1662,7 +1679,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["game", "poc"]
+		"tags": ["game", "poc"],
+		"noFavicon": true
 	},
 	{
 		"name": "GreyOS",
@@ -1716,7 +1734,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "MacOS Big Sur Clone",
@@ -1743,7 +1762,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["game"]
+		"tags": ["game"],
+		"noFavicon": true
 	},
 	{
 		"name": "Rimet Desktop",
@@ -1806,7 +1826,8 @@
 		"source": "https://github.com/zeondev/pluto",
 		"notes": "",
 		"archive": "",
-		"tags": ["top"]
+		"tags": ["top"],
+		"noFavicon": true
 	},
 	{
 		"name": "webKDE",
@@ -1815,7 +1836,8 @@
 		"source": "https://github.com/baroxyton/webKDE",
 		"notes": "",
 		"archive": "",
-		"tags": ["uncanny"]
+		"tags": ["uncanny"],
+		"noFavicon": true
 	},
 	{
 		"name": ".solutionsOS",
@@ -1896,7 +1918,8 @@
 		"source": "https://github.com/Ingan121/ModernActiveDesktop",
 		"notes": "",
 		"archive": "",
-		"tags": ["poc"]
+		"tags": ["poc"],
+		"noFavicon": true
 	},
 	{
 		"name": "l3S GR*S MOT$",
@@ -1968,7 +1991,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Yosub Kim",
@@ -2022,7 +2046,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "JSDesk",
@@ -2040,7 +2065,8 @@
 		"source": "https://github.com/Bobuxstation/Kasius-Next",
 		"notes": "",
 		"archive": "",
-		"tags": ["poc"]
+		"tags": ["poc"],
+		"noFavicon": true
 	},
 	{
 		"name": "Nestor Siré",
@@ -2058,7 +2084,8 @@
 		"source": "https://github.com/broimluna/mountainOS",
 		"notes": "",
 		"archive": "",
-		"tags": ["poc"]
+		"tags": ["poc"],
+		"noFavicon": true
 	},
 	{
 		"name": "skyOS",
@@ -2067,7 +2094,8 @@
 		"source": "https://github.com/broimluna/skyos",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "mellyeliu",
@@ -2130,7 +2158,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Systems 01",
@@ -2211,7 +2240,8 @@
 		"source": "https://github.com/ritenv/retro-desktop",
 		"notes": "",
 		"archive": "",
-		"tags": ["poc", "misc"]
+		"tags": ["poc", "misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "Vtron",
@@ -2445,7 +2475,8 @@
 		"source": "https://github.com/Raptor1818/RaptorOS",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "mojsx",
@@ -2544,7 +2575,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Sacred OS",
@@ -2598,7 +2630,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["poc", "personal"]
+		"tags": ["poc", "personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Minesweeper Online",
@@ -2625,7 +2658,8 @@
 		"source": "https://github.com/eyemono-moe/eye-os",
 		"notes": "",
 		"archive": "",
-		"tags": ["poc"]
+		"tags": ["poc"],
+		"noFavicon": true
 	},
 	{
 		"name": "LeagueOS",
@@ -2679,7 +2713,8 @@
 		"source": "https://github.com/achtaitaipai/kas-os",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal", "poc"]
+		"tags": ["personal", "poc"],
+		"noFavicon": true
 	},
 	{
 		"name": "Linux on the Web",
@@ -2787,7 +2822,8 @@
 		"source": "https://github.com/xero/windows98.website",
 		"notes": "",
 		"archive": "",
-		"tags": ["poc"]
+		"tags": ["poc"],
+		"noFavicon": true
 	},
 	{
 		"name": "Paul's Web Desktop",
@@ -2796,7 +2832,8 @@
 		"source": "https://github.com/peaBerberian/peaberberian.github.io",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal", "game", "top"]
+		"tags": ["personal", "game", "top"],
+		"noFavicon": true
 	},
 	{
 		"name": "ClaireOS",
@@ -2841,7 +2878,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["uncanny", "top"]
+		"tags": ["uncanny", "top"],
+		"noFavicon": true
 	},
 	{
 		"name": "Aperture94",
@@ -2868,7 +2906,8 @@
 		"source": "https://github.com/owdproject/client",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "CoffeeOS",
@@ -2985,7 +3024,8 @@
 		"source": "https://github.com/cottenpanda/yanliuos",
 		"notes": "Works only in\nChromium based browsers",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "RomaOS",
@@ -3102,7 +3142,8 @@
 		"source": "https://github.com/leonardonapoless/leocodes",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Linux OS Clone",
@@ -3111,7 +3152,8 @@
 		"source": "https://github.com/hey-Zayn/ArchLinux-OS",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal", "misc"]
+		"tags": ["personal", "misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "Axes OS",
@@ -3120,7 +3162,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal", "tool"]
+		"tags": ["personal", "tool"],
+		"noFavicon": true
 	},
 	{
 		"name": "Chus Margallo Portfolio",
@@ -3138,7 +3181,8 @@
 		"source": "https://github.com/mental-os/Aurora-OS.js",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "AqadilOS",
@@ -3219,7 +3263,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "filip kostic",
@@ -3264,7 +3309,8 @@
 		"source": "https://github.com/Linkus-star/linkus-star.github.io",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Adam Lambert '98",
@@ -3372,7 +3418,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc", "personal"]
+		"tags": ["misc", "personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "KnowledgeWorker",
@@ -3399,7 +3446,8 @@
 		"source": "https://github.com/igtoth/cde-motif-desktop",
 		"notes": "",
 		"archive": "",
-		"tags": ["uncanny", "top"]
+		"tags": ["uncanny", "top"],
+		"noFavicon": true
 	},
 	{
 		"name": "NovOS",
@@ -3444,7 +3492,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Wikipedia File Explorer",
@@ -3516,7 +3565,8 @@
 		"source": "https://github.com/ikerperez12/IP-OS-LINUX",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "Lost OS",
@@ -3525,7 +3575,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "Hyggshi OS",
@@ -3534,7 +3585,8 @@
 		"source": "https://github.com/HyggshiOSDeveloper/hyggshi-os-website",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "Trollsoft OIL XP",
@@ -3606,7 +3658,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "macOS Web",
@@ -3615,7 +3668,8 @@
 		"source": "https://github.com/StarKnightt/macos-web",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal", "top"]
+		"tags": ["personal", "top"],
+		"noFavicon": true
 	},
 	{
 		"name": "ElyraOS",
@@ -3669,7 +3723,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Bookmark OS",
@@ -3696,7 +3751,8 @@
 		"source": "https://github.com/Fuheshka/portfolio",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal"]
+		"tags": ["personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "Wiesław's Mac OS 9",
@@ -3723,7 +3779,8 @@
 		"source": "https://github.com/wieslawsoltes/Win31",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "PhreshOS",
@@ -3732,7 +3789,8 @@
 		"source": "https://github.com/PhreshOS/system",
 		"notes": "You can enter random\nuser and password",
 		"archive": "",
-		"tags": ["top", "misc"]
+		"tags": ["top", "misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "iTom",
@@ -3894,7 +3952,8 @@
 		"source": "https://github.com/Krumpy1337/NextStepEmu",
 		"notes": "",
 		"archive": "",
-		"tags": ["misc"]
+		"tags": ["misc"],
+		"noFavicon": true
 	},
 	{
 		"name": "KrumpyOS",

@@ -1,43 +1,40 @@
-// Saves the list of web desktops without a favicon in missing-favicons.json.
+// Flags the web desktops without a favicon with "noFavicon": true in remote-desktops.json.
 // Browsers can't read the status of Google's response, so we check it before deploying.
-import { existsSync, readFileSync, writeFileSync } from 'fs';
+import { readFileSync, writeFileSync } from 'fs';
 
 const DESKTOPS_FILE = new URL('../src/resources/remote-desktops.json', import.meta.url);
-const MISSING_FILE = new URL('../src/resources/missing-favicons.json', import.meta.url);
 const PARALLEL_REQUESTS = 12;
 const TIMEOUT_MS = 10000;
 
-const readJson = file => JSON.parse(readFileSync(file, 'utf8'));
-
 const faviconUrl = url => `https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=${encodeURIComponent(url)}&size=48`;
 
-const urls = readJson(DESKTOPS_FILE)
-  .filter(website => website.archive === '')
-  .map(website => website.url);
+const desktops = JSON.parse(readFileSync(DESKTOPS_FILE, 'utf8'));
+const active = desktops.filter(website => website.archive === '');
 
-const previouslyMissing = new Set(existsSync(MISSING_FILE) ? readJson(MISSING_FILE) : []);
 const missing = new Set();
 const unknown = [];
 
-const checkFavicon = async (url) => {
+const checkFavicon = async (website) => {
   try {
-    const response = await fetch(faviconUrl(url), { signal: AbortSignal.timeout(TIMEOUT_MS) });
+    const response = await fetch(faviconUrl(website.url), {
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    });
     await response.arrayBuffer();
 
     if (response.status === 404) {
-      missing.add(url);
+      missing.add(website.url);
     } else if (!response.ok) {
       throw new Error(`status ${response.status}`);
     }
   } catch (error) {
     // can't tell if it's missing (e.g. offline), so keep the previous result
-    unknown.push(`${url} (${error.message})`);
-    if (previouslyMissing.has(url)) missing.add(url);
+    unknown.push(`${website.url} (${error.message})`);
+    if (website.noFavicon) missing.add(website.url);
   }
 };
 
-// every worker takes the next url from the same queue until it's empty
-const queue = [...urls];
+// every worker takes the next website from the same queue until it's empty
+const queue = [...active];
 const worker = async () => {
   while (queue.length > 0) {
     // eslint-disable-next-line no-await-in-loop
@@ -47,11 +44,19 @@ const worker = async () => {
 
 await Promise.all(Array.from({ length: PARALLEL_REQUESTS }, worker));
 
-// keep the same order as remote-desktops.json to have clean git diffs
-const result = urls.filter(url => missing.has(url));
-writeFileSync(MISSING_FILE, `${JSON.stringify(result, null, 2)}\n`);
+const updated = desktops.map(({ noFavicon, ...website }) => (
+  missing.has(website.url) ? { ...website, noFavicon: true } : website
+));
 
-console.log(`${result.length} of ${urls.length} websites have no favicon`);
+const json = JSON.stringify(updated, null, '\t')
+  // keep arrays of strings on one line like the hand-written file, e.g. "tags": ["top", "tool"]
+  .replace(
+    /\[\n\t+("[^\n]*"(?:,\n\t+"[^\n]*")*)\n\t+\]/g,
+    (_, items) => `[${items.split(/,\n\t+/).join(', ')}]`,
+  );
+writeFileSync(DESKTOPS_FILE, json);
+
+console.log(`${missing.size} of ${active.length} websites have no favicon`);
 if (unknown.length > 0) {
   console.warn(`Could not check ${unknown.length} websites:\n${unknown.join('\n')}`);
 }
