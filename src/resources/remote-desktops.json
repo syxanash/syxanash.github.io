@@ -3962,5 +3962,32 @@
 		"notes": "",
 		"archive": "",
 		"tags": ["personal"]
+	},
+	{
+		"name": "aerith.me",
+		"url": "https://aerith.me",
+		"icon": "windows_new.png",
+		"source": "",
+		"notes": "",
+		"archive": "",
+		"tags": ["personal"]
+	},
+	{
+		"name": "BBSBENCH 1.3",
+		"url": "https://bbsbench.vercel.app",
+		"icon": "amiga.gif",
+		"source": "https://github.com/hellasleeper108/bbsbench",
+		"notes": "",
+		"archive": "",
+		"tags": ["misc", "tool"]
+	},
+	{
+		"name": "AnthoNIX Aero",
+		"url": "https://rockaneroll.github.io/AnthoNIX-aero/",
+		"icon": "windows_new.png",
+		"source": "https://github.com/rockaneroll/AnthoNIX-aero",
+		"notes": "",
+		"archive": "",
+		"tags": ["personal"]
 	}
 ]
