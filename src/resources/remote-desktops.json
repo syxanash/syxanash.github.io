@@ -1675,7 +1675,7 @@
 	{
 		"name": "Game Database",
 		"url": "https://refuge.tokyo",
-		"icon": "obscure.gif",
+		"icon": "linux.gif",
 		"source": "",
 		"notes": "",
 		"archive": "",
@@ -2397,15 +2397,6 @@
 		"tags": ["personal"]
 	},
 	{
-		"name": "public access memories",
-		"url": "https://www.publicaccessmemories.com",
-		"icon": "obscure.gif",
-		"source": "",
-		"notes": "",
-		"archive": "",
-		"tags": ["poc"]
-	},
-	{
 		"name": "Wes95",
 		"url": "https://wes.dev",
 		"icon": "windows.gif",
@@ -3104,7 +3095,7 @@
 		"icon": "mac_new.gif",
 		"source": "",
 		"notes": "",
-		"archive": "",
+		"archive": "https://web.archive.org/web/20260907155358/https://lucypham.github.io/desktop-archive/",
 		"tags": ["personal"]
 	},
 	{
@@ -3326,7 +3317,7 @@
 		"icon": "linux.gif",
 		"source": "",
 		"notes": "",
-		"archive": "",
+		"archive": "https://web.archive.org/web/20260310033648/https://www.daylman.com/",
 		"tags": ["personal", "poc"]
 	},
 	{
@@ -3550,7 +3541,7 @@
 	},
 	{
 		"name": "Yuki OS",
-		"url": "https://yukios.netlify.app",
+		"url": "https://yukios.pages.dev",
 		"icon": "linux.gif",
 		"source": "https://github.com/Reeyuki/YukiOS",
 		"notes": "",
@@ -3727,7 +3718,7 @@
 	},
 	{
 		"name": "Bookmark OS",
-		"url": "https://chengmarc.com",
+		"url": "https://home.chengmarc.com",
 		"icon": "mac_new.gif",
 		"source": "https://github.com/chengmarc/chengmarc.github.io",
 		"notes": "",
@@ -3992,5 +3983,14 @@
 		"archive": "",
 		"tags": ["personal"],
 		"noFavicon": true
+	},
+	{
+		"name": "Homeio",
+		"url": "https://demo.homeio.app",
+		"icon": "linux.gif",
+		"source": "https://github.com/doctor-io/homeio",
+		"notes": "",
+		"archive": "",
+		"tags": ["misc"]
 	}
 ]
