@@ -5,6 +5,7 @@
   height: 426px; /* 26px menu bar + 400px canvas */
   margin: 0 auto;
   border: 0;
+  padding-bottom: 1rem;
 }
 
 /* react-draggable adds this class to <body> while dragging. Without this rule

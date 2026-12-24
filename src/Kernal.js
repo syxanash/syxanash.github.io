@@ -487,6 +487,7 @@ class Kernal extends Component {
 
     return (
       <XBill
+        isWindowOpened={ this.isWindowOpened }
         openWindow={ this.openWindow }
         initialX={ copyrightWatermarkComponent.x }
         initialY={ copyrightWatermarkComponent.y - haflsizeXBill }

@@ -62,7 +62,7 @@ class XBill extends Component {
   }
 
   smashAnimationUpdater = () => {
-    const { openWindow } = this.props;
+    const { openWindow, isWindowOpened } = this.props;
 
     if (this.smashFrameIndex + 1 < this.smashAnimationFrames) {
       this.smashFrameIndex = this.smashFrameIndex + 1;
@@ -74,7 +74,9 @@ class XBill extends Component {
         },
       });
 
-      openWindow('xbill');
+      if (!isWindowOpened('xbill')) {
+        openWindow('xbill');
+      }
 
       return;
     }
