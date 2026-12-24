@@ -13,6 +13,7 @@ import { WebDesktopsAlertHeader, WebDesktopsAlertBody } from './windows/WebDeskt
 import { GabrieleHeader, GabrieleBody } from './windows/Gabriele';
 import { OSInfoWindowHeader, OSInfoWindowBody } from './windows/OSInfoWindow';
 import { FixHeader, FixBody } from './windows/Fix';
+import { ActualXBillHeader, ActualXBillBody } from './windows/ActualXBill';
 
 import PippoTheme from '../themes/PippoTheme';
 import PippoDistracted from '../themes/PippoDistracted';
@@ -206,6 +207,20 @@ export default function WindowsList() {
       windowTheme: PippoTheme,
       unfocusedTheme: PippoDistracted,
     },
+    xbill: {
+      hasFullScreen: true,
+      hasCustomBody: false,
+      tiltAnimation: false,
+      canCloseWindow: true,
+      hasScreensaver: false,
+      opened: false,
+      focused: false,
+      header: ActualXBillHeader,
+      body: ActualXBillBody,
+      windowTheme: PippoTheme,
+      unfocusedTheme: PippoDistracted,
+    },
+    // keep this entry last: focusWindow uses the last DOM node as a fixed marker
     fixmycomputer: {
       hasFullScreen: true,
       hasCustomBody: false,

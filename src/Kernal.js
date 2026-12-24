@@ -291,7 +291,11 @@ class Kernal extends Component {
 
     // make sure the window we chose is not already on top of the others
     if (chosenWindow !== lastElement.previousSibling.id || topWindowOpened === undefined) {
-      windowsContainer.insertBefore(chosenWindowDiv, lastElement);
+      if (windowsContainer.moveBefore) {
+        windowsContainer.moveBefore(chosenWindowDiv, lastElement);
+      } else {
+        windowsContainer.insertBefore(chosenWindowDiv, lastElement);
+      }
 
       const { windowsList } = this.state;
       _.set(windowsList, `${chosenWindowDiv.previousSibling.id}.focused`, false);
@@ -483,7 +487,7 @@ class Kernal extends Component {
 
     return (
       <XBill
-        kernelPanic={ this.kernelPanic }
+        openWindow={ this.openWindow }
         initialX={ copyrightWatermarkComponent.x }
         initialY={ copyrightWatermarkComponent.y - haflsizeXBill }
       />

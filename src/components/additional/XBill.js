@@ -62,7 +62,7 @@ class XBill extends Component {
   }
 
   smashAnimationUpdater = () => {
-    const { kernelPanic } = this.props;
+    const { openWindow } = this.props;
 
     if (this.smashFrameIndex + 1 < this.smashAnimationFrames) {
       this.smashFrameIndex = this.smashFrameIndex + 1;
@@ -74,9 +74,7 @@ class XBill extends Component {
         },
       });
 
-      if (kernelPanic) {
-        kernelPanic();
-      }
+      openWindow('xbill');
 
       return;
     }

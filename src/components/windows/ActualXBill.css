@@ -1,0 +1,14 @@
+.xbill-frame {
+  display: block;
+  width: 400px;
+  max-width: 100%;
+  height: 426px; /* 26px menu bar + 400px canvas */
+  margin: 0 auto;
+  border: 0;
+}
+
+/* react-draggable adds this class to <body> while dragging. Without this rule
+   the iframe swallows the mouse events and the drag gets stuck. */
+.react-draggable-transparent-selection .xbill-frame {
+  pointer-events: none;
+}
