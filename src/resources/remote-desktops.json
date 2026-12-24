@@ -3992,5 +3992,23 @@
 		"notes": "",
 		"archive": "",
 		"tags": ["misc"]
+	},
+	{
+		"name": "AnthoNIX98",
+		"url": "https://rockaneroll.github.io/AnthoNIX98/",
+		"icon": "windows.gif",
+		"source": "https://github.com/rockaneroll/AnthoNIX98",
+		"notes": "Press the \"Wake\" button\nto access the desktop",
+		"archive": "",
+		"tags": ["misc"]
+	},
+	{
+		"name": "ZarateXP",
+		"url": "https://iazara.github.io/ZarateXP-Portfolio_v1/",
+		"icon": "windows_new.png",
+		"source": "https://github.com/IAZARA/ZarateXP-Portfolio_v1",
+		"notes": "",
+		"archive": "",
+		"tags": ["personal", "game"]
 	}
 ]
