@@ -3717,10 +3717,10 @@
 		"noFavicon": true
 	},
 	{
-		"name": "Bookmark OS",
+		"name": "Home Page OS",
 		"url": "https://home.chengmarc.com",
 		"icon": "mac_new.gif",
-		"source": "https://github.com/chengmarc/chengmarc.github.io",
+		"source": "https://github.com/chengmarc/home-page-os",
 		"notes": "",
 		"archive": "",
 		"tags": ["tool"]
