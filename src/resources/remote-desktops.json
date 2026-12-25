@@ -2759,7 +2759,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["poc", "personal"]
+		"tags": ["poc", "personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "MEDICALMALADIES",
@@ -4010,7 +4011,6 @@
 		"source": "https://github.com/IAZARA/ZarateXP-Portfolio_v1",
 		"notes": "",
 		"archive": "",
-		"tags": ["personal", "game"],
-		"noFavicon": true
+		"tags": ["personal", "game"]
 	}
 ]
