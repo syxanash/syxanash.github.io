@@ -101,7 +101,7 @@ class CreditsBody extends Component {
               <li className='list-content'>
                 This site is not affiliated, associated, authorized, endorsed by,
                 or in any way officially connected (except with hrefs lol)
-                to the websites listed in the pages <b>Links</b> and <b>Web Desktops</b>.
+                to the websites listed in the pages <b>Links</b> and <b>Web Desktops Gallery</b>.
               </li>
             </ul>
             <ul style={ { display: activeTab === 4 ? 'block' : 'none' } }>

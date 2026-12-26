@@ -27,7 +27,7 @@ class TheAgent extends Component {
       <span>
         I'm the <b>Agent</b> behind the window.
         I see you're exploring the graphical user interface.
-        This page is called <b>Web Desktops</b>, careful not to procrastinate too much in here!
+        This page is called <b>Web Desktops Gallery</b>, careful not to procrastinate too much in here!
       </span>,
       <span>
         I still remember how excited Simone's grandma was when she

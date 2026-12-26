@@ -15,7 +15,7 @@ import wdLogo from '../../resources/images/webdesktopsLogo.png';
 class WebDesktopsAboutHeader extends Component {
   render = () => (
     <React.Fragment>
-      About Web Desktops
+      About the Gallery
     </React.Fragment>
   )
 }
@@ -57,7 +57,7 @@ class WebDesktopsAboutBody extends Component {
             <img src={ wdLogo } alt='Web Desktops logo' style={ { height: '120px' } } />
           </div>
           <span>
-            The web's biggest hand curated directory of apps, portfolios
+            The web's biggest hand curated gallery of apps, portfolios
             and experiments that mimic the appearance and functionality of
             desktop operating systems, these are commonly known as <b>Web Desktops</b>
           </span>

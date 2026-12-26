@@ -47,7 +47,7 @@ const FALLBACK_ICONS = {
 class WebDesktopsHeader extends Component {
   render = () => (
     <React.Fragment>
-      <img src={ mainWindowIcon } alt='remote desktops icon' style={ { height: '15px' } }/> Web Desktops
+      <img src={ mainWindowIcon } alt='remote desktops icon' style={ { height: '15px' } }/> Web Desktops Gallery
     </React.Fragment>
   )
 }
