@@ -2759,7 +2759,8 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["poc", "personal"]
+		"tags": ["poc", "personal"],
+		"noFavicon": true
 	},
 	{
 		"name": "MEDICALMALADIES",
