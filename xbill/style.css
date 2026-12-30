@@ -70,7 +70,6 @@ dialog button:active { border-color: var(--dark) var(--light) var(--light) var(-
 #error { color: white; }
 
 /* Embedded in an iframe: the React95 window already provides the frame. */
-body { background: var(--face); }
 #window { border: 0; }
 #menubar { height: 26px; }
 #field { max-width: 100vw; }
