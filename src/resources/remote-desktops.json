@@ -1679,8 +1679,7 @@
 		"source": "",
 		"notes": "",
 		"archive": "",
-		"tags": ["game", "poc"],
-		"noFavicon": true
+		"tags": ["game", "poc"]
 	},
 	{
 		"name": "GreyOS",
