@@ -81,6 +81,7 @@ class BootScreen extends Component {
     const firstBootDone = !!JSON.parse(localStorage.getItem('firstBootDone'));
     const crtEnabled = !!JSON.parse(localStorage.getItem('crt'));
     const computerFixed = !!JSON.parse(localStorage.getItem('fixed'));
+    const activeDesktops = webDesktops.filter(site => site.archive === '');
 
     this.state = {
       bootMessageCounter: 0,
@@ -113,7 +114,7 @@ class BootScreen extends Component {
         <div>&nbsp;&nbsp;<span className='console-text-green'>Host OS is <span className='console-text-yellow'>{getOSName()}</span></span></div>,
         <div><span className='console-text-blue'>Scanning for Harddisk partitions and creating <span className='console-text-yellow'>/etc/fstab</span>... <span className='console-text-green'>Done.</span></span></div>,
         <div><span className='console-text-green'>Network device <span className='console-text-purple'>eth0</span> detected, DHCP broadcasting for IP. <span className='console-text-blue'>(Backgrounding)</span></span></div>,
-        <div><span className='console-text-green'>Loading <span className='console-text-purple'>Web Desktops</span> Network............ <span className='console-text-yellow'>{webDesktops.length} Desktops</span> found.</span></div>,
+        <div><span className='console-text-green'>Loading <span className='console-text-purple'>Web Desktops</span> Network............ <span className='console-text-yellow'>{activeDesktops.length} Desktops</span> found.</span></div>,
         <div>INIT: Entering runlevel: 5</div>,
         // eslint-disable-next-line max-len
         <div>-----------------------------------------------------------------------<br />&nbsp;&nbsp;&nbsp;&nbsp;Pippo OS Web Deskt☺p<br />&nbsp;&nbsp;&nbsp;&nbsp;Please stand by a few seconds while the optimal configuration<br />&nbsp;&nbsp;&nbsp;&nbsp;is being determined<br /><br />After this session terminates, the system will automatically shut down.<br />-----------------------------------------------------------------------</div>,
